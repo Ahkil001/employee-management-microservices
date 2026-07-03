@@ -9,8 +9,8 @@
         <version>3.5.16</version>
         <relativePath /> <!-- lookup parent from repository -->
     </parent>
-    <groupId>com.use.service</groupId>
-    <artifactId>user-service</artifactId>
+    <groupId>com.employee.service</groupId>
+    <artifactId>employee-service</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>user-service</name>
     <description />
