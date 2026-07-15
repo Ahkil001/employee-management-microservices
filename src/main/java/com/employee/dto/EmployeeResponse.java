@@ -1,31 +1,32 @@
-package com.user.dto;
+package com.employee.dto;
 
 import java.time.LocalDate;
-import java.time.LocalDateTime;
 import java.util.UUID;
 
-import com.user.entity.EmployeeStatus;
-
 import lombok.Builder;
-import lombok.Getter;
-import lombok.Setter;
+import lombok.Data;
 
-@Getter
-@Setter
+@Data
 @Builder
 public class EmployeeResponse {
 
 	private UUID id;
-	private UUID userId;
-	private String employeeCode;
-	private String firstName;
-	private String lastName;
-	private String department;
-	private String designation;
-	private String phone;
-	private EmployeeStatus status;
-	private LocalDate joiningDate;
-	private LocalDateTime createdAt;
-	private LocalDateTime updatedAt;
 
+	private UUID userId;
+
+	private String employeeCode;
+
+	private String firstName;
+
+	private String lastName;
+
+	private String department;
+
+	private String designation;
+
+	private String mobile;
+
+	private LocalDate joiningDate;
+
+	private String status;
 }
